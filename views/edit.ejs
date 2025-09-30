@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/edit.css">
+</head>
+<body>
+    
+    <form method="POST" action="/posts/<%= post.id %>/edit">
+        <label for="bio">Bio:</label><br>
+        <textarea name="bio" id="bio" rows="4" cols="40" required><%= post.bio %></textarea><br>
+        <button type="submit">Update Bio</button>
+    </form>

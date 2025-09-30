@@ -1,0 +1,14 @@
+.card{
+    width: 200px;
+    height: 250px;
+    background-color: rgb(132, 141, 130);
+    color: black;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+.card h3{
+    margin-top: 65px;
+}

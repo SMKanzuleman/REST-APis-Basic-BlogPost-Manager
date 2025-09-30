@@ -1,0 +1,148 @@
+/* Search form styling */
+#searchForm {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#searchInput {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1.1rem;
+    margin-left: 30px;
+    margin-right: 20px;
+    box-sizing: border-box;
+}
+
+#searchForm button[type="submit"] {
+    background: linear-gradient(90deg, #97da23 0%, #bb852e 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    transition: background 0.2s, transform 0.2s;
+    margin: 0;
+}
+
+#searchForm button[type="submit"]:hover {
+    background: linear-gradient(90deg, #bb852e 0%, #97da23 100%);
+    transform: translateY(-2px) scale(1.04);
+}
+/* Create New Post button styling */
+button {
+    background: linear-gradient(90deg, #97da23 0%, #bb852e 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    transition: background 0.2s, transform 0.2s;
+    margin-left: 12px;
+}
+
+button a {
+    color: inherit;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    display: block;
+    padding: 0;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #bb852e 0%, #97da23 100%);
+    transform: translateY(-2px) scale(1.04);
+}
+body{
+    background-color: rgb(110, 110, 110);
+    color: black;
+}
+h1 {
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+#header {
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+
+    /* Glassmorphism essentials */
+    background: rgba(151, 218, 35, 0.877);
+    /* semi-transparent white */
+    border-radius: 15px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    backdrop-filter: none;
+    /* frosted blur effect */
+    -webkit-backdrop-filter: blur(10px);
+    /* Safari support */
+
+    /* Extra polish */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    color: #ff0000;
+    /* keep your red heading */
+}
+/* Container for all cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    /* 5 cards per row */
+    gap: 20px;
+    /* space between cards */
+    padding: 20px;
+}
+
+.card {
+    border-radius: 15px;
+    padding: 20px;
+    height: 250px;
+
+    /* Glass effect */
+    background: rgba(187, 133, 46, 0.9);
+    /* navy blue tint with transparency */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: blur(12px);
+
+    /* Shadow */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect for depth */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+.username{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.bio{
+    color: black;
+    font-family: monospace;
+}
+#one{
+    margin-bottom: 5px;
+    color: black;
+}

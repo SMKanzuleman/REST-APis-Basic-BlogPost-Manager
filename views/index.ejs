@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="header">
+        <H1>ALl Blog Posts</H1>
+    </div>
+    <div class="btns">
+        <button><a href="http://localhost:8080/posts/new">Create New Post</a></button>
+        <button id="searchBtn">Search Post by ID</button>
+        <form id="searchForm" action="/posts/" method="get" style="display:none; margin-top:10px;">
+            <input type="number" name="id" id="searchInput" placeholder="Enter Post ID" required style="padding:8px; border-radius:5px; border:1px solid #ccc;">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+<script>
+    const searchBtn = document.getElementById('searchBtn');
+    const searchForm = document.getElementById('searchForm');
+    searchBtn.addEventListener('click', function() {
+        searchForm.style.display = searchForm.style.display === 'none' ? 'block' : 'none';
+    });
+    searchForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const id = document.getElementById('searchInput').value;
+        window.location.href = `/posts/${id}`;
+    });
+</script>
+ 
+    <div class="card-container">
+        <% for (let post of posts) { %>
+            <div class="card">
+                <h3 class="username">
+                    <%= post.username %>
+                </h3>
+                <p class="bio">
+                    <%= post.bio %>
+                </p>
+            <div class="button-row">
+                <div style="width:100%; display:flex; justify-content:flex-start; margin:10px 0;">
+                    <button style="width:60%;"><a href="/posts/<%= post.id %>">Show Post</a></button>
+                </div>
+                <div style="width:100%; display:flex; justify-content:center; margin:10px 0;">
+                    <button style="width:60%;"><a href="/posts/<%= post.id %>/edit">Edit Post</a></button>
+                </div>
+                <div style="width:100%; display:flex; justify-content:flex-end; margin:10px 0;">
+                    <form method="POST" action="/posts/<%= post.id %>/delete" style="width:60%;">
+                        <button type="submit" style="background:#d9534f; color:white; width:100%;">Delete</button>
+                    </form>
+                </div>
+            </div>
+
+            </div>
+            <% } %>
+</div>
+
+
+
+</body>
+
+</html>
